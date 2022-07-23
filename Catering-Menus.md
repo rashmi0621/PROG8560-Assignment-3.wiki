@@ -12,7 +12,9 @@ It's your day MAKE IT MEMORABLE Weddings, Anniversaries, Baby showers Celebrate 
 Have a question for us **CONTACT US** TODAY Phone: +1 85 258 9857
 
 22 Royal Street, University Avenue, Ontario
+
 RESERVATIONS NUMBER: +1 25 854 78521
 WORKING HOURS:
+
 MON- FRI: 08:00 AM - 10:00 PM
 SAT - SUN: 10:00 AM - 11:00 PM
