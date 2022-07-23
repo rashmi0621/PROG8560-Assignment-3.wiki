@@ -13,21 +13,3 @@ Planning an important business meeting with your partners? Impress them with lun
 
 **Catering Special Events**
 Weather you are celebrating your birthday, have a family reunion or something else, we’ll make it enjoying and memorable. Our experts have years of experience in party planning and will make sure it is a delicious success, enjoying and memorable for you and your guests! Time to put your party hat on!
-
-# **SPECIAL EVENTS MENU**
-Elegant and sensual dish choices for your special day that will please you and your guests. From rustic BBQ to multi-course menu, we’ll prepare something delicious and exciting.
-
-# **CORPORATE EVENTS MENU**
-Great food is a soul of every event, so our professional chefs offer you only the best dishes for your corporate event. From canapes to multi-course menus. Take a look!
-
-# **SOCIAL EVENTS MENU**
-Our talented culinary team have some nice surprises for you. Special combination of different dishes in one tasty and exciting menu! Menu that will please you and your guests.
-
-It's your day
-MAKE IT MEMORABLE
-Weddings, Anniversaries, Baby showers
-Celebrate your special event in beautiful atmosphere of Royal Plate. Exquisite & creative cousine, friendly atmosphere and highly professional staff will make your special day beautiful & enjoyable. You can select from couple of pre-made menus for every occasion that should please many different palates or work with us to create your own menu.
-
-Have a question for us
-CONTACT US TODAY
-Phone: +1 85 258 9857
